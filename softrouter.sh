@@ -7,10 +7,10 @@ BIN_PATH="/usr/bin/ech-workers"
 TMP_DIR="/tmp/ech-workers"
 
 # 默认配置
-DEFAULT_BEST_IP="joeyblog.net"
-DEFAULT_SERVER_ADDR="echo.example.com:443"
+DEFAULT_BEST_IP="162.159.36.76"
+DEFAULT_SERVER_ADDR="11.donghua.de5.net:443"
 DEFAULT_LISTEN_ADDR="0.0.0.0:30001"
-DEFAULT_TOKEN=""
+DEFAULT_TOKEN="lei"
 DEFAULT_DNS="https://dns.alidns.com/dns-query"
 DEFAULT_ECH_DOMAIN="cloudflare-ech.com"
 DEFAULT_ROUTING="global" # 默认分流模式 global
